@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theodora – a personal assistant</title>
+<meta name="description" content="Theodora is a private, single-user personal assistant that reads its owner’s Google account (read-only) to prepare daily briefings, reminders, and email summaries.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1d2330;
+    --muted: #556070;
+    --link: #1a5fb4;
+    --rule: #d8dde6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181f;
+      --text: #e6e9ef;
+      --muted: #a2adbd;
+      --link: #8ab8f5;
+      --rule: #2c3442;
+    }
+  }
+  html { background: var(--bg); }
+  body {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+    font: 1.0625rem/1.65 Georgia, "Times New Roman", serif;
+    color: var(--text);
+    background: var(--bg);
+  }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+  h2 { font-size: 1.25rem; margin: 2.25rem 0 0.5rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  .lede { color: var(--muted); font-size: 1.125rem; }
+  a { color: var(--link); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9375rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Theodora</h1>
+  <p class="lede">A private personal assistant that helps its owner stay on top of email and calendar.</p>
+
+  <h2>What it does</h2>
+  <p>Theodora is a personal project built for one person. With the owner’s permission, it reads the owner’s own Google account and uses that information to:</p>
+  <ul>
+    <li>prepare a short daily briefing,</li>
+    <li>send reminders about upcoming events,</li>
+    <li>summarize and sort incoming email.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <p>Only its owner. Theodora is not a public service, it has no sign-up, and it is not offered to anyone else.</p>
+
+  <h2>How it uses Google data</h2>
+  <p>Theodora requests read-only access to the owner’s Google account. It cannot send, edit, or delete anything in the account. The full details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <footer>
+    <p><a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</main>
+</body>
+</html>
